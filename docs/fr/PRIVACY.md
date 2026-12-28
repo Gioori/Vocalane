@@ -40,4 +40,4 @@ Vous pouvez désactiver chaque autorisation dans les paramètres Android. "Suppr
 
 ## Contact
 
-Pour toute question sur la confidentialité, utilisez la page du projet sur GitHub. N'y écrivez pas de données personnelles : la page peut être publique.
+Pour toute question sur la confidentialité, utilisez la page du projet sur GitHub. N'y écrivez pas de données personnelles : la page peut être publique. Si vous choisissez "Envoyer un avis", le modèle du téléphone et les versions d'Android et de Vocalane sont remplis sur GitHub ou dans votre e-mail. Un e-mail nous montre votre adresse, que nous n'utilisons que pour vous répondre.

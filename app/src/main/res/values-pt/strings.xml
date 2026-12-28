@@ -219,4 +219,10 @@
     <string name="time_minutes">há %1$d min</string>
     <string name="time_hours">há %1$d h</string>
     <string name="time_days">há %1$d d</string>
+    <string name="feedback_title">Enviar feedback</string>
+    <string name="feedback_detail">Conte como foi no seu carro</string>
+    <string name="feedback_text">Funcionou? O que falta? Todo relato ajuda.\n\nNo GitHub todos podem ler e é preciso ter uma conta. Um e-mail é lido somente pelo projeto.\n\nO modelo do telefone e as versões do Android e do Vocalane já vêm preenchidos: você pode mudá-los antes de enviar. Não escreva nomes, números nem conversas.</string>
+    <string name="feedback_github">GitHub</string>
+    <string name="feedback_email">E-mail</string>
+    <string name="feedback_no_app">Nenhum aplicativo pode abrir isto. Escreva para %1$s.</string>
 </resources>

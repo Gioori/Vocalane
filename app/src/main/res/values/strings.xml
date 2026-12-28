@@ -227,4 +227,10 @@
     <string name="time_minutes">%1$d min ago</string>
     <string name="time_hours">%1$d h ago</string>
     <string name="time_days">%1$d d ago</string>
+    <string name="feedback_title">Send feedback</string>
+    <string name="feedback_detail">Tell us how it went in your car</string>
+    <string name="feedback_text">Did it work? What is missing? Every report helps.\n\nOn GitHub everyone can read it, and you need an account. An email is read only by the project.\n\nYour phone model, Android version and Vocalane version are filled in: you can change them before sending. Please leave out names, numbers and chats.</string>
+    <string name="feedback_github">GitHub</string>
+    <string name="feedback_email">Email</string>
+    <string name="feedback_no_app">No app can open this. Write to %1$s.</string>
 </resources>

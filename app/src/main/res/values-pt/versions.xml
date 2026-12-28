@@ -6,6 +6,10 @@
     <string name="versions_new">Novidades</string>
     <string name="versions_fixes">Correções</string>
     <string name="versions_installed">Instalada</string>
+    <string name="v011_summary">Feedback pelo aplicativo</string>
+    <string-array name="v011_new">
+        <item>\"Enviar feedback\" nas configurações, no GitHub ou por e-mail.</item>
+    </string-array>
     <string name="v010_summary">Primeira versão pública</string>
     <string-array name="v010_new">
         <item>Mensagens de voz para conversas do WhatsApp pela tela do Android Auto, com confirmação falada antes do envio.</item>

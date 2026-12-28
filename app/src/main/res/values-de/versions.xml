@@ -6,6 +6,10 @@
     <string name="versions_new">Neu</string>
     <string name="versions_fixes">Korrekturen</string>
     <string name="versions_installed">Installiert</string>
+    <string name="v011_summary">Feedback aus der App</string>
+    <string-array name="v011_new">
+        <item>\"Feedback senden\" in den Einstellungen, auf GitHub oder per E-Mail.</item>
+    </string-array>
     <string name="v010_summary">Erste öffentliche Version</string>
     <string-array name="v010_new">
         <item>Sprachnachrichten an WhatsApp-Chats vom Android-Auto-Display, mit gesprochener Bestätigung vor dem Senden.</item>

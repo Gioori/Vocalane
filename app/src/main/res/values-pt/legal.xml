@@ -26,7 +26,7 @@
         <item>O que os outros recebem|Quando você envia, o WhatsApp recebe a mensagem de voz e a conversa escolhida. O Android Auto recebe os nomes das conversas mostrados na tela. Se você abrir um link, seu navegador abre o site de um terceiro. Cada um aplica a própria política de privacidade.</item>
         <item>Dados de outras pessoas|Os nomes e números das conversas pertencem a outras pessoas. Eles ficam no seu telefone e servem apenas para você responder. Grave somente sua própria voz, ou pessoas que aceitaram ser gravadas.</item>
         <item>Suas escolhas|Você pode desativar cada permissão nas configurações do Android. \"Excluir todos os dados\" nas configurações do Vocalane apaga tudo e retira seu consentimento. Desinstalar o aplicativo também apaga tudo.</item>
-        <item>Contato|Para perguntas sobre privacidade, use a página do projeto no GitHub. Não escreva dados pessoais lá: a página pode ser pública.</item>
+        <item>Contato|Para perguntas sobre privacidade, use a página do projeto no GitHub. Não escreva dados pessoais lá: a página pode ser pública. Se você escolher \"Enviar feedback\", o modelo do telefone e as versões do Android e do Vocalane são preenchidos no GitHub ou no seu e-mail. Um e-mail nos mostra seu endereço, que usamos somente para responder.</item>
     </string-array>
     <string name="third_title">Terceiros e marcas</string>
     <string-array name="third">

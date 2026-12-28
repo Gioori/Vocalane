@@ -26,7 +26,7 @@
         <item>Was andere erhalten|Beim Senden erhält WhatsApp die Sprachnachricht und den gewählten Chat. Android Auto erhält die auf dem Display angezeigten Chatnamen. Wenn du einen Link öffnest, öffnet dein Browser die Website eines Dritten. Jeder von ihnen wendet seine eigene Datenschutzrichtlinie an.</item>
         <item>Daten anderer Personen|Chatnamen und Nummern gehören anderen Personen. Sie bleiben auf deinem Telefon und dienen nur dazu, dass du antworten kannst. Nimm nur deine eigene Stimme auf oder Personen, die der Aufnahme zugestimmt haben.</item>
         <item>Deine Wahlmöglichkeiten|Du kannst jede Berechtigung in den Android-Einstellungen ausschalten. \"Alle Daten löschen\" in den Einstellungen von Vocalane löscht alles und widerruft deine Einwilligung. Auch beim Deinstallieren der App wird alles gelöscht.</item>
-        <item>Kontakt|Für Fragen zum Datenschutz nutze die Projektseite auf GitHub. Schreibe dort keine persönlichen Daten: Die Seite kann öffentlich sein.</item>
+        <item>Kontakt|Für Fragen zum Datenschutz nutze die Projektseite auf GitHub. Schreibe dort keine persönlichen Daten: Die Seite kann öffentlich sein. Wenn du \"Feedback senden\" wählst, werden Telefonmodell, Android-Version und Vocalane-Version auf GitHub oder in deiner E-Mail eingetragen. Eine E-Mail zeigt uns deine Adresse, die wir nur zum Antworten verwenden.</item>
     </string-array>
     <string name="third_title">Dritte und Marken</string>
     <string-array name="third">

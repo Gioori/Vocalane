@@ -40,4 +40,4 @@ Você pode desativar cada permissão nas configurações do Android. "Excluir to
 
 ## Contato
 
-Para perguntas sobre privacidade, use a página do projeto no GitHub. Não escreva dados pessoais lá: a página pode ser pública.
+Para perguntas sobre privacidade, use a página do projeto no GitHub. Não escreva dados pessoais lá: a página pode ser pública. Se você escolher "Enviar feedback", o modelo do telefone e as versões do Android e do Vocalane são preenchidos no GitHub ou no seu e-mail. Um e-mail nos mostra seu endereço, que usamos somente para responder.

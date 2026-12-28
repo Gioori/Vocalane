@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (28 December 2026)
+
+- "Send feedback" in the settings, on GitHub or by email. The phone model and versions are filled in for you.
+
 ## 0.1.0 (28 December 2026)
 
 First public version.

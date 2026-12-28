@@ -40,4 +40,4 @@ Du kannst jede Berechtigung in den Android-Einstellungen ausschalten. "Alle Date
 
 ## Kontakt
 
-Für Fragen zum Datenschutz nutze die Projektseite auf GitHub. Schreibe dort keine persönlichen Daten: Die Seite kann öffentlich sein.
+Für Fragen zum Datenschutz nutze die Projektseite auf GitHub. Schreibe dort keine persönlichen Daten: Die Seite kann öffentlich sein. Wenn du "Feedback senden" wählst, werden Telefonmodell, Android-Version und Vocalane-Version auf GitHub oder in deiner E-Mail eingetragen. Eine E-Mail zeigt uns deine Adresse, die wir nur zum Antworten verwenden.

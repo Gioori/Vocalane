@@ -93,6 +93,8 @@ internal fun SettingsPage(
             dismissButton = { TextButton(onClick = { erasing = false }) { Text(stringResource(R.string.cancel)) } }
         )
     }
+    var feedback by rememberSaveable { mutableStateOf(false) }
+    if (feedback) FeedbackDialog { feedback = false }
     Page(stringResource(R.string.settings), back) {
         CarSetupCard(alwaysExpanded = true)
         Section(stringResource(R.string.section_recording)) {
@@ -155,6 +157,7 @@ internal fun SettingsPage(
             }
         }
         LinkCard(R.drawable.ic_lock_wave, R.string.lock_title, R.string.lock_entry_detail, openSmartLock)
+        LinkCard(R.drawable.ic_feedback, R.string.feedback_title, R.string.feedback_detail) { feedback = true }
         LinkCard(R.drawable.ic_history, R.string.versions_title, R.string.versions_entry_detail, openVersions)
         LinkCard(R.drawable.ic_about, R.string.about_entry, R.string.about_entry_detail, openAbout)
     }

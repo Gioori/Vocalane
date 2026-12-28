@@ -40,4 +40,4 @@ You can turn off each permission in Android's settings. "Delete all data" in Voc
 
 ## Contact
 
-For questions about privacy use the project's page on GitHub. Do not write personal data there: the page may be public.
+For questions about privacy use the project's page on GitHub. Do not write personal data there: the page may be public. If you choose "Send feedback", your phone model, Android version and Vocalane version are filled in on GitHub or in your email. An email shows us your address, which we use only to reply.

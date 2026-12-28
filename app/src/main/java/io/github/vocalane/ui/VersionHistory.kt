@@ -17,6 +17,7 @@ internal data class Release(
 /** Newest first. The first one must match versionName in build.gradle.kts (checked by a unit test). */
 internal object VersionHistory {
     val releases = listOf(
+        Release("0.1.1", "2026-12-28", R.string.v011_summary, news = R.array.v011_new),
         Release("0.1.0", "2026-12-28", R.string.v010_summary, news = R.array.v010_new)
     )
 }

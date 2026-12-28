@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feedback: a speech bubble with the sound wave inside. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M12,9h24a5,5 0,0 1,5 5v15a5,5 0,0 1,-5 5h-13l-8,7v-7h-3a5,5 0,0 1,-5 -5v-15a5,5 0,0 1,5 -5z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M16.5,20v3 M24,16.5v10 M31.5,20v3" />
+</vector>

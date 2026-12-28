@@ -23,7 +23,7 @@
 Typing while driving is dangerous, and a voice message is often all you need. Vocalane puts your recent WhatsApp chats on
 the Android Auto display and lets you answer with a voice message in your own voice.
 
-Version 0.1.0 is the first one, and it is **experimental**. It has been tried in a real car with a Samsung
+Vocalane is new and **experimental**. It has been tried in a real car with a Samsung
 phone, and now it needs yours: every car, phone and language is different. If you try it,
 [tell us how it went](#tell-us-how-it-went). It takes a minute.
 
@@ -80,6 +80,7 @@ While the car is connected, someone who takes the phone may be able to open it w
 Your feedback decides what gets fixed first. Even "it worked in my car" is useful.
 
 - **[Tell us about your car and phone](../../issues/new?template=feedback.yml)**: what worked, what didn't, what is missing.
+- **From the app**: Settings → Send feedback, on GitHub or by email.
 - **[Report a problem](../../issues/new?template=bug.yml)**: what you did and what happened.
 - **[Suggest an idea](../../issues/new?template=idea.yml)**.
 

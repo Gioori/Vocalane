@@ -26,7 +26,7 @@
         <item>Ce que reçoivent les autres|À l\'envoi, WhatsApp reçoit le message vocal et la discussion choisie. Android Auto reçoit les noms de discussion affichés à l\'écran. Si vous ouvrez un lien, votre navigateur ouvre le site d\'un tiers. Chacun applique sa propre politique de confidentialité.</item>
         <item>Données d\'autres personnes|Les noms et numéros des discussions appartiennent à d\'autres personnes. Ils restent sur votre téléphone et ne servent qu\'à vous permettre de répondre. N\'enregistrez que votre propre voix, ou des personnes qui ont accepté d\'être enregistrées.</item>
         <item>Vos choix|Vous pouvez désactiver chaque autorisation dans les paramètres Android. \"Supprimer toutes les données\" dans les paramètres de Vocalane efface tout et retire votre consentement. Désinstaller l\'application efface aussi tout.</item>
-        <item>Contact|Pour toute question sur la confidentialité, utilisez la page du projet sur GitHub. N\'y écrivez pas de données personnelles : la page peut être publique.</item>
+        <item>Contact|Pour toute question sur la confidentialité, utilisez la page du projet sur GitHub. N\'y écrivez pas de données personnelles : la page peut être publique. Si vous choisissez \"Envoyer un avis\", le modèle du téléphone et les versions d\'Android et de Vocalane sont remplis sur GitHub ou dans votre e-mail. Un e-mail nous montre votre adresse, que nous n\'utilisons que pour vous répondre.</item>
     </string-array>
     <string name="third_title">Tiers et marques</string>
     <string-array name="third">

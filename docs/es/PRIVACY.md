@@ -40,4 +40,4 @@ Puedes desactivar cada permiso en los ajustes de Android. "Eliminar todos los da
 
 ## Contacto
 
-Para preguntas sobre privacidad usa la página del proyecto en GitHub. No escribas allí datos personales: la página puede ser pública.
+Para preguntas sobre privacidad usa la página del proyecto en GitHub. No escribas allí datos personales: la página puede ser pública. Si eliges "Enviar comentarios", el modelo del teléfono y las versiones de Android y Vocalane se escriben en GitHub o en tu correo. Un correo nos muestra tu dirección, que usamos solo para responderte.
