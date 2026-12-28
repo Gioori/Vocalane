@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German translation of values/versions.xml: same items, same order. -->
+<resources>
+    <string name="versions_title">Versionsverlauf</string>
+    <string name="versions_entry_detail">Neues in jeder Version</string>
+    <string name="versions_new">Neu</string>
+    <string name="versions_fixes">Korrekturen</string>
+    <string name="versions_installed">Installiert</string>
+    <string name="v010_summary">Erste öffentliche Version</string>
+    <string-array name="v010_new">
+        <item>Sprachnachrichten an WhatsApp-Chats vom Android-Auto-Display, mit gesprochener Bestätigung vor dem Senden.</item>
+        <item>Favoriten, die im Auto immer in der Liste stehen.</item>
+        <item>Bedingungen, Datenschutzhinweis und Einwilligung, bevor die App irgendetwas tun kann.</item>
+        <item>Anleitung zum Senden bei gesperrtem Telefon (Smart Lock).</item>
+        <item>Auf Deutsch, Englisch, Italienisch, Spanisch, Französisch und Portugiesisch, je nach Sprache des Telefons.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,39 @@
+name: Feedback from your car
+description: Tell us how Vocalane works for you
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Please leave out names, phone numbers, chats and voice messages.** For anything private write to vocalane@proton.me."
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: "Example: Galaxy S23, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car or display, and how it connects
+      placeholder: "Example: Toyota Yaris 2022, Android Auto by cable"
+  - type: input
+    id: version
+    attributes:
+      label: Vocalane version
+      description: Settings → Version history
+      placeholder: "0.1.0"
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked?
+      options:
+        - label: My chats were listed on the car display
+        - label: The recording stopped when I went quiet
+        - label: It understood my spoken yes or no
+        - label: The message was sent to the right chat
+        - label: The other person could play it
+  - type: textarea
+    id: notes
+    attributes:
+      label: What would make it better?

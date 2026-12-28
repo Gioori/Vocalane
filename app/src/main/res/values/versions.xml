@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Version history page. Add new versions here and in VersionHistory.kt. -->
+<resources>
+    <string name="versions_title">Version history</string>
+    <string name="versions_entry_detail">What is new in each version</string>
+    <string name="versions_new">What\'s new</string>
+    <string name="versions_fixes">Fixes</string>
+    <string name="versions_installed">Installed</string>
+    <string name="v010_summary">First public version</string>
+    <string-array name="v010_new">
+        <item>Voice messages to WhatsApp chats from the Android Auto display, with a spoken confirmation before sending.</item>
+        <item>Favorites that are always listed in the car.</item>
+        <item>Terms, privacy notice and consent before the app can do anything.</item>
+        <item>Guide to sending with the phone locked (Smart Lock).</item>
+        <item>In English, Italian, Spanish, German, French and Portuguese, following the phone\'s language.</item>
+    </string-array>
+</resources>

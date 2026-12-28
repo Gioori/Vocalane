@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French translation of values/legal.xml: same items, same order. -->
+<resources>
+    <string name="legal_updated">Dernière mise à jour : 28 décembre 2026</string>
+    <string name="terms_title">Conditions d\'utilisation</string>
+    <string-array name="terms">
+        <item>Ce qu\'est Vocalane|Vocalane est une application indépendante et expérimentale qui vous aide à enregistrer un message vocal depuis l\'écran de votre voiture et à le transmettre à WhatsApp sur votre propre téléphone. Ce n\'est pas un service de messagerie et elle ne remplace pas WhatsApp.</item>
+        <item>WhatsApp est un tiers|WhatsApp appartient à WhatsApp LLC, qui fait partie de Meta Platforms. Vocalane n\'est ni réalisée, ni approuvée, ni parrainée, ni assistée par ces sociétés. Vos messages, contacts et compte WhatsApp sont régis uniquement par les conditions et la politique de confidentialité de WhatsApp.</item>
+        <item>Risque pour votre compte WhatsApp|Pour envoyer un message vocal, Vocalane utilise le service d\'accessibilité d\'Android afin d\'appuyer à votre place sur le bouton Envoyer de WhatsApp. Les conditions de WhatsApp restreignent l\'utilisation automatisée : WhatsApp pourrait donc limiter ou bannir un compte qui utilise ce type d\'outil. C\'est à vous de décider si vous acceptez ce risque. Lisez les conditions de WhatsApp avant d\'utiliser Vocalane.</item>
+        <item>Utilisation autorisée|N\'utilisez Vocalane qu\'avec votre propre compte et votre propre téléphone, pour envoyer des messages enregistrés par vous à des personnes qui s\'attendent à avoir de vos nouvelles. Les messages en masse, le spam, le harcèlement, l\'usurpation d\'identité et toute utilisation illégale sont interdits.</item>
+        <item>Sécurité au volant|Vous êtes seul responsable de conduire prudemment et de respecter le code de la route là où vous vous trouvez. Configurez l\'application à l\'arrêt, une fois garé. Ne l\'utilisez pas quand elle pourrait vous distraire.</item>
+        <item>Vérifiez le destinataire|Vocalane essaie de choisir la bonne discussion et demande confirmation avant l\'envoi, mais elle peut se tromper, par exemple quand deux discussions portent le même nom ou quand WhatsApp modifie ses écrans. Ne l\'utilisez pas pour des messages urgents, confidentiels ou d\'urgence.</item>
+        <item>Licence open source|Le code source de Vocalane est un logiciel libre sous licence GNU General Public License, version 3 (GPL-3.0). Rien dans ces conditions ne retire les droits que cette licence vous donne d\'utiliser, d\'étudier, de modifier et de partager le code. Ces conditions expliquent les risques et l\'utilisation responsable de l\'application publiée par Vocalane Project.</item>
+        <item>Aucune garantie|Vocalane est fournie \"en l\'état\" et \"selon disponibilité\". Elle peut cesser de fonctionner à tout moment, par exemple après une mise à jour de WhatsApp, d\'Android ou d\'Android Auto.</item>
+        <item>Responsabilité|Dans la mesure permise par la loi, le développeur n\'est pas responsable des dommages liés à l\'utilisation de Vocalane, y compris les messages non envoyés ou envoyés à la mauvaise personne, les limitations ou bannissements de comptes tiers, les amendes, les accidents ou la perte de données. Rien ici ne limite la responsabilité que la loi interdit de limiter, ni vos droits de consommateur.</item>
+        <item>Modifications et traductions|Si ces conditions changent de façon importante, l\'application vous demande de les accepter à nouveau. Vous pouvez cesser d\'utiliser Vocalane et la désinstaller à tout moment. Les traductions sont fournies pour vous aider : en cas de différence, le texte anglais s\'applique, sauf si la loi en dispose autrement.</item>
+    </string-array>
+    <string name="privacy_page_title">Politique de confidentialité</string>
+    <string-array name="privacy">
+        <item>En bref|Vocalane n\'a ni compte, ni serveur, ni publicité, ni statistiques. Elle n\'a pas l\'autorisation internet d\'Android : elle ne peut donc pas envoyer elle-même vos données au développeur ou à quelqu\'un d\'autre.</item>
+        <item>Ce qu\'elle lit|Avec votre autorisation, elle lit les notifications WhatsApp pour savoir quelles discussions vous ont écrit récemment. Elle ne garde que le nom de la discussion, son identifiant (qui peut contenir un numéro de téléphone) et l\'heure. Le texte des messages n\'est ni enregistré ni affiché.</item>
+        <item>Ce qu\'elle enregistre sur votre téléphone|Jusqu\'à 20 discussions récentes des 7 derniers jours ; les favoris que vous ajoutez, avec nom et numéro ; vos enregistrements ; vos paramètres. Tout se trouve dans l\'espace privé de l\'application et est exclu des sauvegardes Android.</item>
+        <item>Messages vocaux|Le micro n\'enregistre qu\'une fois que vous avez choisi une discussion ou appuyé sur Enregistrer. Un message vocal fait en voiture est supprimé de Vocalane quelques minutes après l\'envoi, ou au prochain démarrage de l\'application. La copie envoyée reste dans WhatsApp.</item>
+        <item>Service d\'accessibilité|Il ne fonctionne que dans WhatsApp, et pendant 30 secondes au maximum après votre demande d\'envoi. Il trouve la discussion choisie et appuie sur Envoyer. Il ne collecte, n\'enregistre et ne partage pas ce qui est à l\'écran.</item>
+        <item>Vos réponses vocales|Quand Vocalane vous demande un oui ou un non, elle utilise une reconnaissance vocale qui fonctionne sur le téléphone. Votre réponse n\'est transmise au service vocal de votre téléphone, souvent Google, que si vous activez \"Reconnaissance vocale en ligne\" ; ce service peut la traiter sur ses serveurs selon sa propre politique de confidentialité. Le message vocal lui-même n\'est jamais transmis à la reconnaissance. Les phrases prononcées, qui contiennent le nom de la discussion, utilisent la synthèse vocale réglée sur votre téléphone.</item>
+        <item>Ce que reçoivent les autres|À l\'envoi, WhatsApp reçoit le message vocal et la discussion choisie. Android Auto reçoit les noms de discussion affichés à l\'écran. Si vous ouvrez un lien, votre navigateur ouvre le site d\'un tiers. Chacun applique sa propre politique de confidentialité.</item>
+        <item>Données d\'autres personnes|Les noms et numéros des discussions appartiennent à d\'autres personnes. Ils restent sur votre téléphone et ne servent qu\'à vous permettre de répondre. N\'enregistrez que votre propre voix, ou des personnes qui ont accepté d\'être enregistrées.</item>
+        <item>Vos choix|Vous pouvez désactiver chaque autorisation dans les paramètres Android. \"Supprimer toutes les données\" dans les paramètres de Vocalane efface tout et retire votre consentement. Désinstaller l\'application efface aussi tout.</item>
+        <item>Contact|Pour toute question sur la confidentialité, utilisez la page du projet sur GitHub. N\'y écrivez pas de données personnelles : la page peut être publique.</item>
+    </string-array>
+    <string name="third_title">Tiers et marques</string>
+    <string-array name="third">
+        <item>Aucune affiliation|Vocalane est un projet indépendant. Elle n\'est ni affiliée à WhatsApp LLC, Meta Platforms, Inc. ou Google LLC, ni approuvée ou parrainée par ces sociétés.</item>
+        <item>Marques|WhatsApp est une marque de WhatsApp LLC. Android et Android Auto sont des marques de Google LLC. Ces noms ne servent qu\'à indiquer avec quoi Vocalane fonctionne. Aucun logo de tiers n\'est utilisé.</item>
+        <item>Services de tiers|WhatsApp, Android Auto et les services vocaux du téléphone sont gérés par d\'autres sociétés. Le développeur ne les contrôle pas et n\'est pas responsable de leur contenu, de leur disponibilité, de leurs prix ou du traitement des données.</item>
+        <item>Logiciels open source|Vocalane est copyright 2026 Vocalane Project et publiée sous licence GPL-3.0, sans aucune garantie. Son code source se trouve sur la page GitHub du projet. Elle est réalisée avec Kotlin, kotlinx.coroutines et les bibliothèques AndroidX, dont Jetpack Compose, toutes sous licence Apache 2.0.</item>
+    </string-array>
+    <string name="welcome_title">Bienvenue dans Vocalane</string>
+    <string name="welcome_intro">Avant de commencer, lisez ce que fait l\'application. Rien n\'est lu, enregistré ou envoyé avant votre accord.</string>
+    <string-array name="welcome_points">
+        <item>WhatsApp est une autre société. Vocalane ne lui est pas affiliée.</item>
+        <item>Vocalane appuie sur Envoyer dans WhatsApp à votre place. WhatsApp pourrait limiter ou bannir les comptes qui utilisent l\'automatisation.</item>
+        <item>Les noms et numéros des discussions restent sur ce téléphone. Le texte des messages n\'est jamais enregistré.</item>
+        <item>Vous êtes responsable de votre conduite et de ce que vous envoyez.</item>
+    </string-array>
+    <string name="welcome_accept_terms">J\'ai lu et j\'accepte les conditions d\'utilisation et la politique de confidentialité.</string>
+    <string name="welcome_accept_risk">Je comprends que WhatsApp est un tiers et que mon compte WhatsApp pourrait être limité ou banni.</string>
+    <string name="welcome_continue">Accepter et continuer</string>
+    <string name="welcome_exit">Fermer l\'application</string>
+    <string name="disclose_agree">J\'accepte</string>
+    <string name="disclose_decline">Pas maintenant</string>
+    <string name="disclose_a11y_title">Service d\'accessibilité</string>
+    <string name="disclose_a11y">Vocalane utilise le service d\'accessibilité d\'Android pour trouver la discussion choisie et appuyer sur Envoyer dans WhatsApp, seulement après votre demande d\'envoi et pendant 30 secondes au maximum.\n\nPour cela, elle lit ce que WhatsApp affiche à l\'écran à ce moment-là. Rien n\'est enregistré ni partagé.\n\nAcceptez-vous d\'ouvrir les paramètres Android pour l\'activer ?</string>
+    <string name="disclose_notif_title">Accès aux notifications</string>
+    <string name="disclose_notif">Android accorde cette autorisation pour toutes les notifications. Vocalane ne regarde que celles de WhatsApp, pour lister les discussions qui vous ont écrit. Elle enregistre sur ce téléphone le nom de la discussion, l\'identifiant et l\'heure, jamais le message.\n\nElle s\'en sert aussi pour savoir quel lecteur était en marche et le relancer après un message vocal.\n\nAcceptez-vous d\'ouvrir les paramètres Android pour l\'activer ?</string>
+</resources>

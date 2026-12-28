@@ -1,0 +1,13 @@
+name: Suggest an idea
+description: Something you would like Vocalane to do
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Please leave out names, phone numbers, chats and voice messages.** For anything private write to vocalane@proton.me."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and when would it help you?
+    validations:
+      required: true

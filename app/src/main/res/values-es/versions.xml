@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish translation of values/versions.xml: same items, same order. -->
+<resources>
+    <string name="versions_title">Historial de versiones</string>
+    <string name="versions_entry_detail">Novedades de cada versión</string>
+    <string name="versions_new">Novedades</string>
+    <string name="versions_fixes">Correcciones</string>
+    <string name="versions_installed">Instalada</string>
+    <string name="v010_summary">Primera versión pública</string>
+    <string-array name="v010_new">
+        <item>Mensajes de voz a chats de WhatsApp desde la pantalla de Android Auto, con confirmación hablada antes de enviar.</item>
+        <item>Favoritos siempre en la lista del coche.</item>
+        <item>Términos, aviso de privacidad y consentimiento antes de que la aplicación pueda hacer nada.</item>
+        <item>Guía para enviar con el teléfono bloqueado (Smart Lock).</item>
+        <item>En español, inglés, italiano, alemán, francés y portugués, según el idioma del teléfono.</item>
+    </string-array>
+</resources>

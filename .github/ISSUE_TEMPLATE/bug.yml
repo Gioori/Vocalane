@@ -1,0 +1,39 @@
+name: Report a problem
+description: Something didn't work
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Please leave out names, phone numbers, chats and voice messages.** For anything private write to vocalane@proton.me."
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: "Example: Galaxy S23, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car or display, and how it connects
+      placeholder: "Example: Toyota Yaris 2022, Android Auto by cable"
+  - type: input
+    id: version
+    attributes:
+      label: Vocalane version
+      description: Settings → Version history
+      placeholder: "0.1.0"
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: whatsapp
+    attributes:
+      label: WhatsApp version and language

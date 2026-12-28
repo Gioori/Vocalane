@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German translation of values/legal.xml: same items, same order. -->
+<resources>
+    <string name="legal_updated">Letzte Aktualisierung: 28. Dezember 2026</string>
+    <string name="terms_title">Nutzungsbedingungen</string>
+    <string-array name="terms">
+        <item>Was Vocalane ist|Vocalane ist eine unabhängige, experimentelle App, mit der du vom Autodisplay aus eine Sprachnachricht aufnehmen und an WhatsApp auf deinem eigenen Telefon übergeben kannst. Sie ist kein Nachrichtendienst und ersetzt WhatsApp nicht.</item>
+        <item>WhatsApp ist ein Drittanbieter|WhatsApp gehört WhatsApp LLC, einem Teil von Meta Platforms. Vocalane wird von ihnen weder hergestellt noch genehmigt, gesponsert oder betreut. Für deine Nachrichten, Kontakte und dein Konto in WhatsApp gelten allein die Bedingungen und die Datenschutzrichtlinie von WhatsApp.</item>
+        <item>Risiko für dein WhatsApp-Konto|Um eine Sprachnachricht zu senden, tippt Vocalane über die Android-Bedienungshilfe für dich auf die Senden-Taste von WhatsApp. Die Bedingungen von WhatsApp schränken automatisierte Nutzung ein. WhatsApp könnte daher ein Konto einschränken oder sperren, das Werkzeuge wie dieses verwendet. Du entscheidest, ob du dieses Risiko eingehst. Lies vor der Nutzung von Vocalane die Bedingungen von WhatsApp.</item>
+        <item>Erlaubte Nutzung|Verwende Vocalane nur mit deinem eigenen Konto und Telefon, um selbst aufgenommene Nachrichten an Personen zu senden, die von dir hören möchten. Massennachrichten, Spam, Belästigung, das Vortäuschen einer fremden Identität und jede rechtswidrige Nutzung sind verboten.</item>
+        <item>Sicheres Fahren|Du allein bist dafür verantwortlich, sicher zu fahren und die Verkehrsregeln an deinem Aufenthaltsort einzuhalten. Richte die App im geparkten Auto ein. Verwende sie nicht, wenn sie dich ablenken könnte.</item>
+        <item>Prüfe den Empfänger|Vocalane versucht, den richtigen Chat zu wählen, und fragt vor dem Senden nach, kann sich aber irren, zum Beispiel wenn zwei Chats denselben Namen haben oder WhatsApp seine Ansichten ändert. Verwende die App nicht für dringende oder vertrauliche Nachrichten oder für Notfälle.</item>
+        <item>Open-Source-Lizenz|Der Quellcode von Vocalane ist freie Software unter der GNU General Public License, Version 3 (GPL-3.0). Nichts in diesen Bedingungen nimmt dir die Rechte, die dir diese Lizenz gibt, den Code zu verwenden, zu untersuchen, zu ändern und weiterzugeben. Diese Bedingungen erklären die Risiken und die verantwortungsvolle Nutzung der vom Vocalane Project veröffentlichten App.</item>
+        <item>Keine Gewährleistung|Vocalane wird \"wie besehen\" und \"wie verfügbar\" bereitgestellt. Die App kann jederzeit aufhören zu funktionieren, zum Beispiel nach einem Update von WhatsApp, Android oder Android Auto.</item>
+        <item>Haftung|Soweit gesetzlich zulässig, haftet der Entwickler nicht für Schäden aus der Nutzung von Vocalane, einschließlich nicht gesendeter oder an die falsche Person gesendeter Nachrichten, Einschränkungen oder Sperren von Konten bei Dritten, Bußgeldern, Unfällen oder Datenverlust. Nichts hier beschränkt eine Haftung, die nach dem Gesetz nicht beschränkt werden darf, oder deine Rechte als Verbraucher.</item>
+        <item>Änderungen und Übersetzungen|Wenn sich diese Bedingungen wesentlich ändern, bittet dich die App, sie erneut zu akzeptieren. Du kannst die Nutzung von Vocalane jederzeit beenden und die App deinstallieren. Übersetzungen dienen der Verständlichkeit: Bei Abweichungen gilt der englische Text, soweit das Gesetz nichts anderes bestimmt.</item>
+    </string-array>
+    <string name="privacy_page_title">Datenschutzhinweis</string>
+    <string-array name="privacy">
+        <item>Kurz gesagt|Vocalane hat kein Konto, keinen Server, keine Werbung und keine Statistik. Die App hat keine Internetberechtigung von Android und kann deine Daten daher nicht selbst an den Entwickler oder andere senden.</item>
+        <item>Was gelesen wird|Mit deiner Erlaubnis liest die App WhatsApp-Benachrichtigungen, um zu wissen, welche Chats dir zuletzt geschrieben haben. Behalten werden nur der Chatname, die Chatkennung (die eine Telefonnummer enthalten kann) und die Uhrzeit. Der Text der Nachrichten wird weder gespeichert noch angezeigt.</item>
+        <item>Was auf deinem Telefon gespeichert wird|Bis zu 20 Chats der letzten 7 Tage; die von dir hinzugefügten Favoriten mit Name und Nummer; deine Aufnahmen; deine Einstellungen. Alles liegt im privaten Speicher der App und ist von Android-Sicherungen ausgenommen.</item>
+        <item>Sprachnachrichten|Das Mikrofon nimmt erst auf, wenn du einen Chat wählst oder auf Aufnehmen tippst. Eine im Auto erstellte Sprachnachricht wird einige Minuten nach dem Senden aus Vocalane gelöscht, oder beim nächsten Start der App. Die gesendete Kopie bleibt in WhatsApp.</item>
+        <item>Bedienungshilfe|Sie arbeitet nur in WhatsApp und höchstens 30 Sekunden lang, nachdem du das Senden verlangt hast. Sie sucht den gewählten Chat und tippt auf Senden. Sie sammelt, speichert oder teilt nicht, was auf dem Bildschirm steht.</item>
+        <item>Deine gesprochenen Antworten|Wenn Vocalane nach einem Ja oder Nein fragt, verwendet die App eine Spracherkennung, die auf dem Telefon läuft. Nur wenn du \"Online-Spracherkennung\" einschaltest, geht deine Antwort an den Sprachdienst deines Telefons, oft Google, der sie nach seiner eigenen Datenschutzrichtlinie auf seinen Servern verarbeiten kann. Die Sprachnachricht selbst wird nie an die Spracherkennung gegeben. Gesprochene Ansagen, die den Chatnamen enthalten, verwenden die auf deinem Telefon eingestellte Sprachausgabe.</item>
+        <item>Was andere erhalten|Beim Senden erhält WhatsApp die Sprachnachricht und den gewählten Chat. Android Auto erhält die auf dem Display angezeigten Chatnamen. Wenn du einen Link öffnest, öffnet dein Browser die Website eines Dritten. Jeder von ihnen wendet seine eigene Datenschutzrichtlinie an.</item>
+        <item>Daten anderer Personen|Chatnamen und Nummern gehören anderen Personen. Sie bleiben auf deinem Telefon und dienen nur dazu, dass du antworten kannst. Nimm nur deine eigene Stimme auf oder Personen, die der Aufnahme zugestimmt haben.</item>
+        <item>Deine Wahlmöglichkeiten|Du kannst jede Berechtigung in den Android-Einstellungen ausschalten. \"Alle Daten löschen\" in den Einstellungen von Vocalane löscht alles und widerruft deine Einwilligung. Auch beim Deinstallieren der App wird alles gelöscht.</item>
+        <item>Kontakt|Für Fragen zum Datenschutz nutze die Projektseite auf GitHub. Schreibe dort keine persönlichen Daten: Die Seite kann öffentlich sein.</item>
+    </string-array>
+    <string name="third_title">Dritte und Marken</string>
+    <string-array name="third">
+        <item>Keine Verbindung|Vocalane ist ein unabhängiges Projekt. Es steht in keiner Verbindung zu WhatsApp LLC, Meta Platforms, Inc. oder Google LLC und wird von ihnen weder unterstützt noch gesponsert.</item>
+        <item>Marken|WhatsApp ist eine Marke von WhatsApp LLC. Android und Android Auto sind Marken von Google LLC. Die Namen werden nur verwendet, um zu sagen, womit Vocalane funktioniert. Es wird kein Logo Dritter verwendet.</item>
+        <item>Dienste Dritter|WhatsApp, Android Auto und die Sprachdienste des Telefons werden von anderen Unternehmen betrieben. Der Entwickler kontrolliert sie nicht und ist nicht verantwortlich für ihre Inhalte, Verfügbarkeit, Preise oder den Umgang mit Daten.</item>
+        <item>Open-Source-Software|Vocalane ist Copyright 2026 Vocalane Project und wird unter der GPL-3.0 ohne jede Gewährleistung veröffentlicht. Der Quellcode steht auf der GitHub-Seite des Projekts. Die App wurde mit Kotlin, kotlinx.coroutines und den AndroidX-Bibliotheken einschließlich Jetpack Compose erstellt, alle unter der Apache License 2.0.</item>
+    </string-array>
+    <string name="welcome_title">Willkommen bei Vocalane</string>
+    <string name="welcome_intro">Bitte lies vor dem Start, was die App tut. Nichts wird gelesen, aufgenommen oder gesendet, bevor du zustimmst.</string>
+    <string-array name="welcome_points">
+        <item>WhatsApp ist ein anderes Unternehmen. Vocalane steht in keiner Verbindung dazu.</item>
+        <item>Vocalane tippt in WhatsApp für dich auf Senden. WhatsApp könnte Konten einschränken oder sperren, die Automatisierung verwenden.</item>
+        <item>Chatnamen und Nummern bleiben auf diesem Telefon. Nachrichtentexte werden nie gespeichert.</item>
+        <item>Du bist für sicheres Fahren und für das, was du sendest, verantwortlich.</item>
+    </string-array>
+    <string name="welcome_accept_terms">Ich habe die Nutzungsbedingungen und den Datenschutzhinweis gelesen und akzeptiere sie.</string>
+    <string name="welcome_accept_risk">Ich verstehe, dass WhatsApp ein Drittanbieter ist und mein WhatsApp-Konto eingeschränkt oder gesperrt werden könnte.</string>
+    <string name="welcome_continue">Akzeptieren und weiter</string>
+    <string name="welcome_exit">App schließen</string>
+    <string name="disclose_agree">Zustimmen</string>
+    <string name="disclose_decline">Nicht jetzt</string>
+    <string name="disclose_a11y_title">Bedienungshilfe</string>
+    <string name="disclose_a11y">Vocalane verwendet die Android-Bedienungshilfe, um den gewählten Chat zu finden und in WhatsApp auf Senden zu tippen, nur nachdem du das Senden verlangt hast und höchstens 30 Sekunden lang.\n\nDafür liest die App, was WhatsApp in diesem Moment auf dem Bildschirm zeigt. Nichts wird gespeichert oder geteilt.\n\nStimmst du zu, die Android-Einstellungen zu öffnen und sie zu aktivieren?</string>
+    <string name="disclose_notif_title">Benachrichtigungszugriff</string>
+    <string name="disclose_notif">Android erteilt diese Berechtigung für alle Benachrichtigungen. Vocalane sieht sich nur die von WhatsApp an, um die Chats aufzulisten, die dir geschrieben haben. Die App speichert Chatname, Kennung und Uhrzeit auf diesem Telefon, nie die Nachricht.\n\nSie nutzt den Zugriff auch, um zu sehen, welcher Player lief, und ihn nach einer Sprachnachricht fortzusetzen.\n\nStimmst du zu, die Android-Einstellungen zu öffnen und ihn zu aktivieren?</string>
+</resources>
