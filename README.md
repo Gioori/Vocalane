@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/Gioori/Vocalane/total?label=downloads&color=brightgreen" alt="Total downloads"></a>
+</p>
+
+<p align="center">
   <img src="docs/images/welcome.png" width="240" alt="Welcome screen with the terms to accept">
   <img src="docs/images/home.png" width="240" alt="Home screen, ready for Android Auto">
   <img src="docs/images/settings.png" width="240" alt="Settings with privacy, the Smart Lock guide and version history">
